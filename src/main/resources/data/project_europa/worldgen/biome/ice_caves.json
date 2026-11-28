@@ -1,0 +1,40 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.5,
+  "effects": {
+    "fog_color": 8370392,
+    "water_color": 4103120,
+    "water_fog_color": 1925002,
+    "sky_color": 10275818
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "project_europa:abyss_coral_patch",
+      "project_europa:lumen_coral_patch",
+      "project_europa:abyss_kelp_column"
+    ],
+    []
+  ]
+}
