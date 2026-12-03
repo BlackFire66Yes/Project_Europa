@@ -1,5 +1,16 @@
 {
   "values": [
-    "project_europa:abyss_stone"
+    "project_europa:abyss_stone",
+    "project_europa:ice_surface",
+    "project_europa:ice_core",
+    "project_europa:ridge_surface",
+    "project_europa:ridge_core",
+    "project_europa:plateau_surface",
+    "project_europa:plateau_core",
+    "project_europa:sea_surface",
+    "project_europa:sea_core",
+    "project_europa:wastes_surface",
+    "project_europa:wastes_core",
+    "project_europa:ice_floe"
   ]
 }

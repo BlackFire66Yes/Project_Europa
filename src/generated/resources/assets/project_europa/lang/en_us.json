@@ -3,6 +3,17 @@
   "block.project_europa.abyss_kelp": "Abyss Kelp",
   "block.project_europa.abyss_kelp_plant": "Abyss Kelp Plant",
   "block.project_europa.abyss_stone": "Abyss Stone",
+  "block.project_europa.ice_core": "Ice Core",
+  "block.project_europa.ice_floe": "Ice Floe",
+  "block.project_europa.ice_surface": "Ice Surface",
   "block.project_europa.lumen_coral": "Lumen Coral",
+  "block.project_europa.plateau_core": "Plateau Core",
+  "block.project_europa.plateau_surface": "Plateau Surface",
+  "block.project_europa.ridge_core": "Ridge Core",
+  "block.project_europa.ridge_surface": "Ridge Surface",
+  "block.project_europa.sea_core": "Sea Core",
+  "block.project_europa.sea_surface": "Sea Surface",
+  "block.project_europa.wastes_core": "Wastes Core",
+  "block.project_europa.wastes_surface": "Wastes Surface",
   "itemGroup.project_europa": "Project Europa"
 }

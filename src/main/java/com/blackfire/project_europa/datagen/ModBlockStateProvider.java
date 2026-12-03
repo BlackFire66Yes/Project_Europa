@@ -30,6 +30,21 @@ public class ModBlockStateProvider extends BlockStateProvider {
                 .forAllStatesExcept(state -> ConfiguredModel.builder().modelFile(kelp).build(),
                         BlockStateProperties.AGE_25);
         simpleBlock(ModBlocks.ABYSS_KELP_PLANT.get(), crossModel("abyss_kelp_plant"));
+
+        // блоки уровней (у ледяной поверхности три случайные текстуры)
+        for (DeferredBlock<Block> levelBlock : ModBlocks.LEVEL_BLOCKS) {
+            if (levelBlock != ModBlocks.ICE_SURFACE) {
+                simpleBlockWithItem(levelBlock.get(), cubeAll(levelBlock.get()));
+            }
+        }
+        ModelFile ice0 = models().cubeAll("ice_surface", modLoc("block/ice_surface"));
+        ModelFile ice1 = models().cubeAll("ice_surface_1", modLoc("block/ice_surface_1"));
+        ModelFile ice2 = models().cubeAll("ice_surface_2", modLoc("block/ice_surface_2"));
+        simpleBlock(ModBlocks.ICE_SURFACE.get(),
+                new ConfiguredModel(ice0), new ConfiguredModel(ice1), new ConfiguredModel(ice2));
+        simpleBlockItem(ModBlocks.ICE_SURFACE.get(), ice0);
+        ModelFile floe = models().cubeAll("ice_floe", modLoc("block/ice_floe")).renderType("translucent");
+        simpleBlockWithItem(ModBlocks.ICE_FLOE.get(), floe);
     }
 
     // Крестообразная модель с прозрачными пикселями

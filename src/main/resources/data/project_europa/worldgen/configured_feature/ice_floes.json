@@ -1,0 +1,24 @@
+{
+  "type": "project_europa:wall_blob",
+  "config": {
+    "state": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "project_europa:ice_floe"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 5
+    },
+    "flatness": 1.3,
+    "lobes": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 5
+    },
+    "jaggedness": 0.35,
+    "max_distance": 12
+  }
+}

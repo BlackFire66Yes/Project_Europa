@@ -15,11 +15,7 @@ public class ModCreativeTabs {
             TABS.register("main", () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.project_europa"))
                     .icon(() -> ModItems.ABYSS_STONE.get().getDefaultInstance())
-                    .displayItems((params, output) -> {
-                        output.accept(ModItems.ABYSS_STONE.get());
-                        output.accept(ModItems.ABYSS_CORAL.get());
-                        output.accept(ModItems.ABYSS_KELP.get());
-                        output.accept(ModItems.LUMEN_CORAL.get());
-                    })
+                    .displayItems((params, output) ->
+                            ModItems.ITEMS.getEntries().forEach(item -> output.accept(item.get())))
                     .build());
 }

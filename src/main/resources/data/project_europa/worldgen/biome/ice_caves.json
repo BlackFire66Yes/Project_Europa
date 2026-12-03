@@ -23,18 +23,19 @@
   "features": [
     [],
     [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
     [
-      "project_europa:abyss_coral_patch",
-      "project_europa:lumen_coral_patch",
-      "project_europa:abyss_kelp_column"
+      "project_europa:wall_coat"
     ],
+    [
+      "project_europa:ice_wall_bumps",
+      "project_europa:ice_floes"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
     []
   ]
 }

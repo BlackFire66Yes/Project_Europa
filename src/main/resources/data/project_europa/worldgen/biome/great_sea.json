@@ -23,7 +23,9 @@
   "features": [
     [],
     [],
-    [],
+    [
+      "project_europa:wall_coat"
+    ],
     [],
     [],
     [],
